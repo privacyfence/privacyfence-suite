@@ -1,3 +1,7 @@
+tld:
+  version: ">=2.0,<3"
+  extends: privacyfence/.github/tld/profile-base.yaml@5515f5de81e9ea9161fe3967e70d46bc46697b3e  # v1
+
 project:
   name: PrivacyFence suite
 docs:
@@ -9,9 +13,7 @@ docs:
     section: "## [Unreleased]"
 git:
   main_branch: main
-  branch_pattern: "<type>/<kebab-case>"
   branch_types: [feature, fix, chore, docs]
-  merge_style: merge-commit
 verify:
   fast:
     - python3 -m pip install -q -r requirements-dev.txt
@@ -36,8 +38,3 @@ ci:
       notes: "Runs by itself on every push and pull request; workflow_dispatch works once it is on main."
 stacks:
   - python
-models:
-  planner: opus
-  orchestrator: sonnet
-  worker: sonnet
-  reviewer: opus
