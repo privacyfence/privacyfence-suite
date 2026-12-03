@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-## [0.1.6] - 2026-12-03
+## [0.1.7] - 2026-12-03
 
 Peek's image tag changed (0.18.1 → 0.19.0); no other tag changed, no `.env` variable is new and no file is dropped. Take the new `PEEK_IMAGE_TAG` into an existing `.env` by hand: `--upgrade` leaves `.env` alone.
 
