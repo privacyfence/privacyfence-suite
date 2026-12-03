@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Peek 0.18.1 → 0.19.0 in every configuration (`PEEK_IMAGE_TAG`). Take the new tag into an existing `.env` by hand: `--upgrade` leaves `.env` alone.
+
 ## [0.1.5] - 2026-11-04
 
 Peek's image tag changed (0.18.0 → 0.18.1); no other tag changed, no `.env` variable is new and no file is dropped. Take the new `PEEK_IMAGE_TAG` into an existing `.env` by hand: `--upgrade` leaves `.env` alone. PrivacyFence follows `latest`, 7.0.0 or later.
