@@ -37,5 +37,6 @@ ci:
       use_when: "The localhost stack started for real: every container healthy and PrivacyFence connected to Peek and Grist"
       notes: "Runs by itself on every push and pull request; workflow_dispatch works once it is on main."
 stacks:
-  - pythonrelease:
+  - python
+release:
   version_files: []   # no version file; the version is only in CHANGELOG.md
