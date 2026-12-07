@@ -38,5 +38,3 @@ ci:
       notes: "Runs by itself on every push and pull request; workflow_dispatch works once it is on main."
 stacks:
   - python
-release:
-  version_files: []   # no version file; the version is only in CHANGELOG.md
